@@ -1,0 +1,89 @@
+<html>
+<head>
+<title>KamalAI Assistant</title>
+
+<style>
+body {
+    background: linear-gradient(135deg, #1e3c72, #2a5298);
+    font-family: 'Segoe UI', sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.chat-container {
+    background: white;
+    width: 600px;
+    border-radius: 15px;
+    box-shadow: 0 15px 40px rgba(0,0,0,0.3);
+    padding: 20px;
+}
+
+h1 {
+    text-align: center;
+    color: #2a5298;
+    margin-bottom: 15px;
+}
+
+textarea {
+    width: 100%;
+    height: 250px;
+    border-radius: 10px;
+    border: 1px solid #ccc;
+    padding: 10px;
+    resize: none;
+    font-size: 14px;
+    background: #f7f9fc;
+}
+
+input[type="text"] {
+    width: 75%;
+    padding: 10px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    margin-top: 10px;
+}
+
+button {
+    padding: 10px 20px;
+    border: none;
+    border-radius: 8px;
+    background: #2a5298;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #1e3c72;
+}
+
+.response {
+    margin-top: 10px;
+    font-weight: bold;
+    color: #2a5298;
+}
+</style>
+</head>
+
+<body>
+
+<div class="chat-container">
+    <h1>🤖 KamalAI Assistant</h1>
+
+    <form method="POST">
+        <textarea name="chat" readonly>{{chat}}</textarea>
+        <br>
+        <input type="text" name="qts" placeholder="Ask me anything..." required />
+        <button type="submit">Send</button>
+    </form>
+
+    <div class="response">
+        {{msg}}
+    </div>
+</div>
+
+</body>
+</html>
